@@ -1,0 +1,16 @@
+# FastAPI and web server
+fastapi
+uvicorn
+python-multipart
+aiofiles
+
+# OpenAI Whisper
+openai
+whisper
+
+# Database integration
+supabase
+
+# Additional utilities
+pydantic
+python-dotenv
